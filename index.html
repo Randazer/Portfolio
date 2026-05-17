@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shubham Jain — CS @ UAlberta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursor-dot"></div>
+
+  <!-- Nav -->
+  <nav id="nav">
+    <div class="nav-logo">SJ</div>
+    <ul class="nav-links">
+      <li><a href="#about">about</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#experience">experience</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ─────────────────────────────────────────────── -->
+  <section id="hero">
+    <canvas id="grid-canvas"></canvas>
+
+    <div class="parallax-layer" data-speed="0.3">
+      <div class="hero-glow glow-1"></div>
+      <div class="hero-glow glow-2"></div>
+    </div>
+
+    <div class="hero-content parallax-layer" data-speed="0.15">
+      <div class="hero-tag">
+        <span class="dot"></span> available for fall internships
+      </div>
+      <h1 class="hero-name">
+        <span class="line" data-text="Shubham">Shubham</span>
+        <span class="line accent" data-text="Jain">Jain</span>
+      </h1>
+      <p class="hero-sub">CS student · machine learning · full-stack</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">view projects</a>
+        <a href="mailto:jain8@ualberta.ca" class="btn-ghost">get in touch</a>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ─────────────────────────────────────────────── -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="section-label">01 — about</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>Building things<br /><em>that actually work.</em></h2>
+          <p>I'm a Computer Science student at the University of Alberta, focused on machine learning, full-stack development, and building systems that are fast, clean, and maintainable.</p>
+          <p>When I'm not writing code I'm at the gym, deep in an anime arc, or reading something about how things work under the hood.</p>
+          <a href="resume.pdf" class="btn-outline" target="_blank">download résumé ↗</a>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-num" data-target="3">0</span>
+            <span class="stat-label">years coding</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="10">0</span>
+            <span class="stat-label">projects shipped</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="92">0</span>
+            <span class="stat-label">% model accuracy</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="2027">0</span>
+            <span class="stat-label">graduating</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ───────────────────────────────────────────── -->
+  <section id="projects">
+    <div class="section-inner">
+      <div class="section-label">02 — projects</div>
+      <h2 class="section-title">Selected work</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card featured">
+          <div class="project-img-wrap">
+            <div class="project-img ml"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>Python</span><span>XGBoost</span><span>SHAP</span><span>scikit-learn</span>
+            </div>
+            <h3>Customer Churn Prediction</h3>
+            <p>End-to-end ML pipeline that hits 92% accuracy. SHAP explainability reports surface top churn drivers for non-technical stakeholders, increasing interpretability by 40%.</p>
+            <div class="project-links">
+              <a href="https://github.com/Randazer" target="_blank" class="link-pill">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img-wrap">
+            <div class="project-img twitter"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>Flask</span><span>SQLite3</span><span>MongoDB</span><span>REST API</span>
+            </div>
+            <h3>Twitter Clone</h3>
+            <p>Full-stack social platform with auth, posting, hashtags, and follow/unfollow. Optimized DB schemas cut query time by 20%.</p>
+            <div class="project-links">
+              <a href="https://github.com/Randazer" target="_blank" class="link-pill">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img-wrap">
+            <div class="project-img dashboard"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>Python</span><span>SQL</span><span>PowerBI</span><span>pandas</span>
+            </div>
+            <h3>Sales Forecasting Dashboard</h3>
+            <p>Automated data pipeline + time-series forecasting. Interactive PowerBI dashboard cut manual reporting effort by 30%.</p>
+            <div class="project-links">
+              <a href="https://github.com/Randazer" target="_blank" class="link-pill">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-img-wrap">
+            <div class="project-img url"></div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>Flask</span><span>PostgreSQL</span><span>Railway</span><span>GitHub Actions</span>
+            </div>
+            <h3>URL Shortener</h3>
+            <p>Serverless-style URL shortener with REST API, click analytics, and full CI/CD pipeline. Auto-deploys on every push to main.</p>
+            <div class="project-links">
+              <a href="https://github.com/Randazer" target="_blank" class="link-pill">GitHub ↗</a>
+              <a href="#" class="link-pill">Live ↗</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ─────────────────────────────────────────────── -->
+  <section id="skills">
+    <div class="section-inner">
+      <div class="section-label">03 — skills</div>
+      <h2 class="section-title">Tech stack</h2>
+
+      <div class="skills-container">
+        <div class="skill-group">
+          <h4>Languages</h4>
+          <div class="skill-pills">
+            <span>Python</span><span>Java</span><span>C</span><span>JavaScript</span><span>SQL</span><span>HTML5/CSS3</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>ML / Data</h4>
+          <div class="skill-pills">
+            <span>scikit-learn</span><span>XGBoost</span><span>SHAP</span><span>pandas</span><span>NumPy</span><span>matplotlib</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Backend & DB</h4>
+          <div class="skill-pills">
+            <span>Flask</span><span>REST APIs</span><span>MySQL</span><span>SQLite3</span><span>MongoDB</span><span>PostgreSQL</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Tools</h4>
+          <div class="skill-pills">
+            <span>Git</span><span>GitHub</span><span>GitHub Actions</span><span>Linux</span><span>PowerBI</span><span>Jira</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scrolling ticker -->
+      <div class="ticker-wrap">
+        <div class="ticker">
+          <span>Python</span><span>·</span>
+          <span>Machine Learning</span><span>·</span>
+          <span>Flask</span><span>·</span>
+          <span>PostgreSQL</span><span>·</span>
+          <span>scikit-learn</span><span>·</span>
+          <span>REST APIs</span><span>·</span>
+          <span>Git</span><span>·</span>
+          <span>GitHub Actions</span><span>·</span>
+          <span>XGBoost</span><span>·</span>
+          <span>pandas</span><span>·</span>
+          <span>MongoDB</span><span>·</span>
+          <span>Linux</span><span>·</span>
+          <span>Python</span><span>·</span>
+          <span>Machine Learning</span><span>·</span>
+          <span>Flask</span><span>·</span>
+          <span>PostgreSQL</span><span>·</span>
+          <span>scikit-learn</span><span>·</span>
+          <span>REST APIs</span><span>·</span>
+          <span>Git</span><span>·</span>
+          <span>GitHub Actions</span><span>·</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ─────────────────────────────────────────── -->
+  <section id="experience">
+    <div class="section-inner">
+      <div class="section-label">04 — experience</div>
+      <h2 class="section-title">Where I've been</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Nov 2022 – Jan 2023</div>
+          <div class="timeline-content">
+            <h3>Field Marketing Representative</h3>
+            <h4>Kognitive Sales Solutions · Edmonton, AB</h4>
+            <p>Generated $2K+ weekly revenue through data-driven CRM recommendations. Increased lead conversion by 15% and customer satisfaction by 20%.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Jan 2023 – Present</div>
+          <div class="timeline-content">
+            <h3>Cashier</h3>
+            <h4>Burger King · Edmonton, AB</h4>
+            <p>Processed 1,000+ transactions weekly with high accuracy. Improved shift productivity by 10% through proactive team support during peak hours.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot active"></div>
+          <div class="timeline-date">Expected Fall 2026</div>
+          <div class="timeline-content highlight">
+            <h3>Software / ML Intern</h3>
+            <h4>Your company here?</h4>
+            <p>Actively seeking fall internship opportunities in software engineering or data science. Open to remote and Edmonton/Canada roles.</p>
+            <a href="mailto:jain8@ualberta.ca" class="link-pill">reach out ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ────────────────────────────────────────────── -->
+  <section id="contact">
+    <div class="section-inner contact-inner">
+      <div class="section-label">05 — contact</div>
+      <h2>Let's build<br /><em>something.</em></h2>
+      <p class="contact-sub">I'm open to internship opportunities, collaborations, and interesting conversations.</p>
+      <a href="mailto:jain8@ualberta.ca" class="btn-primary large">jain8@ualberta.ca ↗</a>
+
+      <div class="social-row">
+        <a href="https://github.com/Randazer" target="_blank">GitHub</a>
+        <span>·</span>
+        <a href="https://linkedin.com/in/shubhamjain2905" target="_blank">LinkedIn</a>
+        <span>·</span>
+        <a href="mailto:jain8@ualberta.ca">Email</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Built by Shubham Jain · deployed on Vercel</span>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
