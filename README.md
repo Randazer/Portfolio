@@ -1,45 +1,17 @@
-# Portfolio
+# Shubham Jain · 3D portfolio
 
-A personal portfolio website with a dark, tech-inspired design and smooth scroll animations.
+A sunlit world of floating islands you fly through as you scroll. Built from scratch with Three.js, GSAP (ScrollTrigger, SplitText) and Lenis. Every 3D model is generated in code, so there are no third-party assets to license.
 
-## Deploy in 5 minutes
+## Run it
+npm install
+npm run dev      # local preview
+npm run build    # production files in dist/
 
-### 1. Create GitHub repo
-```bash
-git init
-git add .
-git commit -m "initial portfolio"
-git remote add origin https://github.com/Randazer/Portfolio.git
-git push -u origin main
-```
+On Vercel, import the repo and keep the defaults (Vite is detected automatically).
 
-### 2. Deploy on Vercel (free)
-1. Go to [vercel.com](https://vercel.com) and sign in with GitHub.
-2. Click **Add New Project**.
-3. Import the `Portfolio` repository.
-4. Keep the default settings and click **Deploy**.
-5. Your site will be live at the assigned Vercel URL.
-
-## What’s included
-```
-portfolio/
-├── index.html      # Sections: Hero, About, Projects, Skills, Experience, Contact
-├── style.css       # Dark techy theme, parallax, animations
-├── main.js         # Parallax, canvas grid, cursor, scroll reveals, counters
-├── vercel.json     # Vercel settings for clean URLs
-└── LICENSE         # Open source license file if present
-```
-
-## Customization
-- Update project links and contact info in `index.html`.
-- Replace the placeholder resume or portfolio details with your real content.
-- Change stat numbers to reflect your actual experience.
-- Add real project screenshots or demo links.
-
-## Features
-- Parallax hero with animated canvas grid and mouse-tracking glow
-- Custom cursor effect
-- Scroll-triggered reveal animations
-- Animated number counters
-- Responsive design with mobile support
-- No external dependencies, built with vanilla HTML/CSS/JS
+## Where things live
+- index.html: all the text on the page
+- src/data.js: Fed funds rate data (FRED, FEDFUNDS) and the skill list
+- src/keys.js: camera stops for each section
+- src/world.js: the 3D world
+- src/main.js: scroll, loader, labels, motion toggle
